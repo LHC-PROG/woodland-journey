@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="An immersive, wordless journey through a living woodland, from a misty creek to a sunlit hillside."><title>Woodland Journey</title><link rel="icon" href="./assets/leaf.svg" type="image/svg+xml"><link rel="stylesheet" href="./style.css"><script src="./controls.js" defer></script><script type="module" src="./journey.js"></script></head>
+<body><div class="landscape-fallback" aria-hidden="true"></div><canvas id="landscape" role="img" aria-label="沿溪流穿过森林、夜色与日落山丘的三维景观"></canvas><div class="vignette" aria-hidden="true"></div>
+<main id="journey" aria-label="森林漫游"><section class="panel" id="scene-1" data-stage="0.0" aria-label="景色 1"></section>
+<section class="panel" id="scene-2" data-stage="0.14285714285714285" aria-label="景色 2"></section>
+<section class="panel" id="scene-3" data-stage="0.2857142857142857" aria-label="景色 3"></section>
+<section class="panel" id="scene-4" data-stage="0.42857142857142855" aria-label="景色 4"></section>
+<section class="panel" id="scene-5" data-stage="0.5714285714285714" aria-label="景色 5"></section>
+<section class="panel" id="scene-6" data-stage="0.7142857142857143" aria-label="景色 6"></section>
+<section class="panel" id="scene-7" data-stage="0.8571428571428571" aria-label="景色 7"></section>
+<section class="panel" id="scene-8" data-stage="1.0" aria-label="景色 8"></section></main>
+<nav class="section-controls" aria-label="切换观察位置"><button type="button" id="section-prev" aria-label="上一处景色" hidden><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 18l8-8 8 8M8 25l8-8 8 8"/></svg></button><button type="button" id="section-next" aria-label="下一处景色"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 7l8 8 8-8M8 14l8 8 8-8"/></svg></button></nav>
+<div class="loading" role="status" aria-label="场景加载中"></div><div class="reading-progress" role="progressbar" aria-label="漫游进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div></body></html>
